@@ -1,0 +1,2 @@
+# Goldie-Trading
+TRADE WITH PRECISION. EARN WITH PROOF.
